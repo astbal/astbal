@@ -1,4 +1,4 @@
- Hi, I’m Astrid 👋
+ # Hi, I’m Astrid 👋
 
    I’m an Enterprise Activation Consultant at Shopify, working with
    enterprise merchants, implementation partners and technology partners
